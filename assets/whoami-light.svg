@@ -15,7 +15,7 @@
 <text x="10" y="26" font-size="12" fill="#0969da" font-weight="600" text-anchor="start" letter-spacing="3" class="fade">01: whoami</text><line x1="129.2" y1="21" x2="870" y2="21" stroke="#d0d7de" stroke-width="1"/>
 <text x="30" y="78" font-size="14" fill="#0969da" font-weight="400" text-anchor="start">$</text>
 <text x="52" y="78" font-size="14" fill="#0d1117" font-weight="600" text-anchor="start">whoami</text>
-<text x="30" y="107" font-size="14" fill="#0d1117" text-anchor="start">I&#x27;m Joy, a researcher working on efficient AI and computer vision.</text>
-<text x="30" y="133" font-size="14" fill="#57606a" text-anchor="start">I build AI models with a focus on deployment under limited compute.</text>
-<text x="30" y="168" font-size="14" fill="#57606a" text-anchor="start">I also explore trustworthy AI.</text>
+<text x="30" y="107" font-size="14" fill="#0d1117" text-anchor="start">I&#x27;m Joy, a researcher working on efficient and trustworthy AI.</text>
+<text x="30" y="133" font-size="14" fill="#57606a" text-anchor="start">I adapt and compress language models, and study when their predictions can be trusted.</text>
+<text x="30" y="168" font-size="14" fill="#57606a" text-anchor="start">I also work on reinforcement learning, computer vision and medical imaging.</text>
 </svg>

@@ -24,7 +24,7 @@
 
 ```python
 class Joy(Human):
-    """Efficient AI for deployment under limited compute."""
+    """Efficient and trustworthy AI under limited compute."""
 
     languages  = ["Python", "Java", "PHP", "SQL", "JavaScript"]
     ai_stack   = ["PyTorch", "TensorFlow", "Keras", "OpenCV"]
@@ -32,9 +32,9 @@ class Joy(Human):
     data_stack = ["NumPy", "Pandas", "Matplotlib", "Seaborn"]
     cloud      = ["AWS", "Docker", "Heroku", "VMware", "KVM"]
 
-    domains    = ["Medical imaging", "Computer vision",
-                  "Adversarial machine learning", "Cloud computing",
-                  "Human-computer interaction"]
+    domains    = ["Efficient language models", "Trustworthy AI",
+                  "Reinforcement learning", "Graph representation learning",
+                  "Computer vision", "Medical imaging", "Cloud computing"]
 ```
 
 <picture>
@@ -42,6 +42,8 @@ class Joy(Human):
   <source media="(prefers-color-scheme: light)" srcset="assets/whoami-details-light.svg">
   <img src="assets/whoami-details-dark.svg" width="100%" alt="Outside research and contact">
 </picture>
+
+<p align="center"><b>Open to opportunities:</b> PhD positions and research or engineering roles in AI and machine learning.</p>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/ecosystem-dark.svg">
@@ -58,13 +60,13 @@ class Joy(Human):
 <table>
   <thead><tr><th align="left">Selected publication</th><th align="left">Venue / year</th></tr></thead>
   <tbody>
+    <tr><td><a href="https://arxiv.org/abs/2609.32267">When Can Old Evaluations Certify a New Model? Label-Efficient Release Decisions under Evaluator Drift</a></td><td>ICLR<br>2027</td></tr>
+    <tr><td><a href="https://arxiv.org/abs/2606.27917">Graph Dimensionality Reduction for Contextual Bandits: Structure-Specific Regret Bounds under Approximate Smoothness and Noisy Eigenspaces</a></td><td>AAAI (Main Technical Track)<br>2027</td></tr>
+    <tr><td><a href="https://arxiv.org/abs/2608.23849">FlowNeg: GFlowNet-Guided Diverse Hard Negative Sampling for Knowledge Graph Embedding</a></td><td>EACL (Main Conference)<br>2027</td></tr>
     <tr><td><a href="https://doi.org/10.1109/ICCVW69036.2025.00118">BAMPolyp: Bi-Axial Mamba Bottleneck for Gastrointestinal Polyp Segmentation</a></td><td>ICCV Workshops (CVAMD)<br>2025</td></tr>
-    <tr><td><a href="https://doi.org/10.1038/s41598-025-87405-w">Tailoring adversarial attacks on deep neural networks for targeted class manipulation using DeepFool algorithm</a></td><td>Scientific Reports<br>2025</td></tr>
     <tr><td><a href="https://doi.org/10.1016/j.engappai.2024.109475">Involution fused convolution for classifying eye-tracking patterns of children with Autism Spectrum Disorder</a></td><td>Engineering Applications of Artificial Intelligence<br>2025</td></tr>
     <tr><td><a href="https://doi.org/10.1038/s41598-023-51015-1">Uncovering local aggregated air quality index with smartphone captured images leveraging efficient deep convolutional neural network</a></td><td>Scientific Reports<br>2024</td></tr>
-    <tr><td><a href="https://doi.org/10.1109/ACCESS.2024.3401074">Sherlock in OSS: A Novel Approach of Content-Based Searching in Object Storage System</a></td><td>IEEE Access<br>2024</td></tr>
     <tr><td><a href="https://doi.org/10.1109/TCC.2022.3162790">Orchestrating Image Retrieval and Storage Over a Cloud System</a></td><td>IEEE Transactions on Cloud Computing<br>2023</td></tr>
-    <tr><td><a href="https://doi.org/10.1145/3588001.3609361">&#x27;Khep&#x27;: Exploring Factors that Influence The Preference of Contractual Rides to Ride-Sharing Apps in Bangladesh</a></td><td>ACM COMPASS<br>2023</td></tr>
     <tr><td><a href="https://doi.org/10.1145/3530190.3534844">Note: Plant Leaf Disease Network (PLeaD-Net): Identifying Plant Leaf Diseases through Leveraging Limited-Resource Deep Convolutional Neural Network</a></td><td>ACM COMPASS<br>2022</td></tr>
   </tbody>
 </table>

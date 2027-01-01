@@ -21,3 +21,4 @@ latest_bio_revision: profile views first; interests removed; domains use standar
 research_status_revision: footer shows the latest own non-merge commit across owned repositories and worked-in forks (own commits ahead of the parent); public repos publish a deterministic subject summary and name; private repos publish @ private with a ledger stage or commit-type label only
 research_status_access: separate RESEARCH_STATUS_TOKEN secret with Contents read; optional RESEARCH_STATUS_REPOS secret scopes scan without exposing private repository names
 missing_secrets: daily workflow preserves packaged private-language cards and research footer until their separate tokens are configured
+profile_revision_2027_01: bio, domains and eight selected publications synced with https://lepotatoguy.github.io/ (checked 2027-01-01); ICLR, AAAI and EACL 2027 papers link to arXiv; open-to-opportunities line added
